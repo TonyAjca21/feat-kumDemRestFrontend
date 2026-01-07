@@ -1,0 +1,18 @@
+<section id="header" class="relative w-full h-[120vh] md:h-[90vh] bg-red-500">
+  <!-- Imagen con borde inferior curvo -->
+  <div class="absolute inset-0 overflow-hidden">
+    <img
+      src="./ImagenPrueba.jpg"
+      alt="fotoRestaurante"
+      class="w-full h-full object-cover"
+      style="clip-path: path('M0,0 H100% V90% Q50% 100% 100% 90% V0 Z');"
+    />
+  </div>
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 w-full h-full bg-black/40 flex flex-col justify-center items-center text-center px-4">
+    <h1 class="text-white text-4xl md:text-6xl font-bold mb-4">Restaurante to Kum Dem</h1>
+    <p class="text-white text-lg md:text-2xl mb-8">Sabor tradicional, una experiencia inolvidable</p>
+    <a href="#menu" class="bg-red-600 text-white px-6 py-3 rounded-full text-lg md:text-xl font-semibold hover:bg-red-700 transition">Explora nuestro menú</a>
+  </div>
+</section>
